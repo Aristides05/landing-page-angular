@@ -1,0 +1,19 @@
+header{
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+
+    .navbar{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    
+        li{
+            margin: 0px 10px;
+
+            a{
+                //formatação do texto
+            }
+        }
+    }
+}
